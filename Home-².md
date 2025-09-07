@@ -1,0 +1,20 @@
+Welcome to the Att-grant-construcao wiki!
+
+"```mermaid
+gantt
+  title Construcao de uma casa
+dateFormat YYYY-MM-DD
+section Secao 1
+Planejamento e aprovacoes:active, a1, 2025-08-28, 20d
+section Secao 2
+Preparaçao do terreno:a2, after a1, 10d
+section Secao 3
+Escavaçao:a3, after a2, 15d
+Fundaçao:a4, after a2, 30d
+section Secao 4
+ Instalaçoes:a5, after a4, 20d
+section Secao 5
+Acabamento Interno:a6,after a5, 25d
+Acabamento Externo:a7, after a6, 15d
+section Secao 6
+Inspecao final:a8, after a7, 5d"
